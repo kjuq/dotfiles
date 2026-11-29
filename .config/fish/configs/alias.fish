@@ -25,8 +25,7 @@ end
 
 if command --search --quiet nvim
 	alias Nvim='env KJUQ_NVIM_NO_EXT_PLUGINS=1 nvim'
-	alias nvimt='nvim $KJUQ_DOCS/__index.md'
-	alias nvimd='nvim +EditReponotes'
+	alias nvimt='nvim +EditDashboard'
 	alias nvimd='nvim +EditDailynote'
 end
 
