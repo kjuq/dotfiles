@@ -10,6 +10,9 @@ vim.api.nvim_create_autocmd('PackChanged', {
 		if kind ~= 'install' and kind ~= 'update' then
 			return
 		end
+		if vim.fn.executable('deno') == 0 then
+			return
+		end
 		vim.system({ 'deno', 'task', '--quiet', 'build:fast' }, { cwd = path }):wait()
 	end,
 })
