@@ -8,6 +8,8 @@ end
 function fish_greeting
 end
 
+set -a fish_function_path "$__fish_config_dir/kjuq/functions"
+
 # pass-through right click
 if status is-interactive; and set -q HERDR_PANE_ID HERDR_BIN_PATH
 	$HERDR_BIN_PATH pane input --current --right-click pane </dev/null >/dev/null 2>&1 &
