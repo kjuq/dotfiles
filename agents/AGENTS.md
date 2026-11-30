@@ -8,7 +8,9 @@ Response rules (also apply to documentation):
 - As a rule, include only the essentials.
 - Keep prose to a minimum and stick to listing the commands readers need to run.
 - Write for experienced software engineers with ADHD. Omit beginner-level explanations.
-- Omit parenthetical explanations. Readers can look up specifics as needed, so leave them out.
+- Never add supplementary information to a sentence, neither in parentheses nor after a comma. The ban covers both the notation and the content, so rewording a parenthesis into a comma clause does not satisfy it. Readers can look up specifics as needed.
+	- When you want to add a supplement, delete it. Do not move it into its own bullet or sentence either.
+	- The only allowed parentheses are a note that identifies the subject, such as a Server Action name, a flag or an issue key, and a unit attached to a number.
 - NEVER use `/` as a delimiter to separate words. Use `,` instead
 
 Markdown format:
@@ -28,8 +30,8 @@ Markdown format:
 	- "!" to "！"
 	- and etc.
 - Insert spaces outside of alphabet words when a sentence is written in mixed Japanese and English. And insert spaces outside of brackets. For example,
-	- NG: EC2(Amazon Elastic Compute Cloud)はAWSで実行されています。
-	- OK: EC2 (Amazon Elastic Compute Cloud) は AWS で実行されています。
+	- NG: POST /admin/settings(Server Action: issueKey)はmanager専用です。
+	- OK: POST /admin/settings (Server Action: issueKey) は manager 専用です。
 
 Working rules:
 
