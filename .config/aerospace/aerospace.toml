@@ -10,12 +10,12 @@ config-version = 2
 
 [gaps]
 
-inner.horizontal = [{ monitor."^built-in retina display$"= 10 }, 20]
-inner.vertical = [{ monitor."^built-in retina display$"= 8 }, 16]
-outer.left = [{ monitor."^built-in retina display$"= 6 }, 40]
-outer.bottom = [{ monitor."^built-in retina display$"= 6 }, 50]
-outer.top = [{ monitor."^built-in retina display$"= 5 }, 35]
-outer.right = [{ monitor."^built-in retina display$"= 6 }, 40]
+inner.horizontal = [{ monitor."^built-in retina display$"= 10 }, 10]
+inner.vertical = [{ monitor."^built-in retina display$"= 8 }, 10]
+outer.left = [{ monitor."^built-in retina display$"= 6 }, 20]
+outer.bottom = [{ monitor."^built-in retina display$"= 6 }, 10]
+outer.top = [{ monitor."^built-in retina display$"= 5 }, 10]
+outer.right = [{ monitor."^built-in retina display$"= 6 }, 20]
 
 
 [mode.main.binding]
