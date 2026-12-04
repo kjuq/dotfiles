@@ -5,7 +5,11 @@ end
 local doc = os.getenv('KJUQ_DOCS')
 
 local function source()
-	vim.cmd.source(vim.fs.joinpath(doc, '.nvim.lua'))
+	local path = vim.fs.joinpath(doc, '.nvim.lua')
+	if vim.fn.filereadable(path) == 0 then
+		return
+	end
+	vim.cmd.source(path)
 end
 
 local function cd()
